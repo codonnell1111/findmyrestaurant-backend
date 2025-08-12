@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e46422bf-a14c-4c09-a480-9865bf458343",
+    "name": "Roberta's",
+    "address": "261 Moore St, Brooklyn, NY 11206, USA",
+    "lat": 40.7050613,
+    "lng": -73.93357830000001,
+    "place_id": "ChIJzSOyOg1dwokRfQ-5htUfsRY",
+    "createdAt": 1754949867888
+  },
+  {
+    "id": "225cf07d-f3d1-4489-ae17-060752e9f59d",
+    "name": "Santa Panza",
+    "address": "1079 Broadway, Brooklyn, NY 11221, USA",
+    "lat": 40.6946664,
+    "lng": -73.9307191,
+    "place_id": "ChIJg26lNwlcwokRdVx1qWCCGIc",
+    "createdAt": 1755010869260
+  },
+  {
+    "id": "79e0b90a-cca6-46c8-a460-15f4b999235f",
+    "name": "Tokyo Record Bar",
+    "address": "127 MacDougal St, New York, NY 10012, USA",
+    "lat": 40.7306426,
+    "lng": -74.00013369999999,
+    "place_id": "ChIJn2fZe5FZwokRKCC3Aw6ldPk",
+    "createdAt": 1755010928739
+  },
+  {
+    "id": "6246da63-65e6-4e77-a836-927ec41a3ee7",
+    "name": "Double Chicken Please",
+    "address": "115 Allen St, New York, NY 10002, USA",
+    "lat": 40.719592,
+    "lng": -73.9904612,
+    "place_id": "ChIJI25hF09ZwokRnmmiXXONRf4",
+    "createdAt": 1755010957781
+  }
+]
